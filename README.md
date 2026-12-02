@@ -159,7 +159,7 @@ Recommended PCB specs: **2 layers, 2oz copper, HASL or ENIG finish.**
 
 ## 🔧 Assembly Notes
 
-> 🔩 **[Insert assembled board photo here]**
+> 🔩 ![Assembled Board](images/BLDC_Control_System.jpeg)
 
 <!-- Example:
 ![Assembled Board](images/assembled.jpg)
